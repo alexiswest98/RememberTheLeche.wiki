@@ -9,24 +9,28 @@
 * Users can create a task for any day of the week.
 * Users can delete a task.
 * Users can edit a task.
+* Users can move their tasks to completed or incomplete.
 
 ## Lists
 * Users can create lists.
 * Users can delete lists.
 * Users can edit lists.
 
-## List Summary
-* A user can see the number of tasks they’ve completed, number of tasks left to do, and the time it took to finish it.
+## Groups
+* A user can make a Group/Team list and add their followers to join the list.
+* Groups have members so you have to add users to get access to the list.
+* Teams can see who completed what task.
 
 ## Search
-* Users can search for keywords in their created tasks.
+* Users can search for their friends and follow them/ add them to teams. 
+* BONUS! Users can search for keywords in their created tasks. (maybe)
 
 ## Subtasks
 * Each individual task and tasks in lists can have a pop up with details.
 * One can make a subtask but it’s only visible if clicked on each task.
 
-## Each user can navigate to their profile page.
+## Profile Page
 * Once logged in a user is directed to their profile page which shows their followers, following, and number of Lists they have made.
 * Your profile dashboard shows today’s date, your tasks for the day, and lists that you have unresolved. 
-* There is also a Team Lists container that holds previews with the titles of your group lists. # 
+* There is also a Team Lists container that holds previews with the titles of your group lists. 
 
