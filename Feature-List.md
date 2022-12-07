@@ -1,4 +1,3 @@
-# Feature List
 ### Remember the Leche, a Remember the Milk clone, is a task manager website for users to create tasks, lists, and team lists where a user can add one’s followers. Each task can store subtasks and each user can view their followers in their profile page.
 
 ## New account creation, log in, log out, and demo login
