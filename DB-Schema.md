@@ -1,1 +1,1 @@
-![DB SCHEMAS](https://files.slack.com/files-pri/T03GU501J-F04ELT57ZU3/image.png)
+![schema](https://user-images.githubusercontent.com/96459347/206810578-a4772aaf-398e-4d92-a0eb-54a99a95c4a5.png)
