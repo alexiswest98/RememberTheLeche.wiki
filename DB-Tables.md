@@ -36,7 +36,7 @@ class Task(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.String(50), nullable=False)
     #this boolean helps us count how many a user has completed
-    list_id = db.Column(db.Integer, db.ForeignKey('lists.id'), nullable=False)
+    list_id = db.Column(db.Integer, db.ForeignKey('lists.id'))
     user_id = db.Column(db.Integer, db.ForeignKey('users.id'))
     due = db.Column(db.Date, nullable=False)
     notes = db.Column(db.String(1000))
