@@ -1,0 +1,1 @@
+![DB SCHEMAS](https://files.slack.com/files-pri/T03GU501J-F04ELT57ZU3/image.png)
