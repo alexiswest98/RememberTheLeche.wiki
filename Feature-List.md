@@ -21,12 +21,12 @@
 * Groups have members so you have to add users to get access to the list.
 * Teams can see who completed what task.
 
+## Following/Followers (GET, DELETE, ADD)
+* Users can add, remove, and view followers.
+
 ## Search (GET)
 * Users can search for their friends and follow them/ add them to teams. 
 * BONUS! Users can search for keywords in their created tasks.
-
-##Following/Followers (GET, DELETE, ADD)
-* Users can add, remove, and view followers.
 
 ## Profile Page (GET)
 * Once logged in a user is directed to their profile page which shows their followers, following, and number of Lists they have made.
